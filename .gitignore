@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.pytest_cache/
+data/
+alerts/
+.env
+*.db
+*.sqlite3
+venv/
+.venv/
